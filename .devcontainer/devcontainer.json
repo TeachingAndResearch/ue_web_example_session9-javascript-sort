@@ -42,7 +42,10 @@
         "naumovs.color-highlight",
 
         // Collaboration
-        "ms-vsliveshare.vsliveshare"
+        "ms-vsliveshare.vsliveshare",
+        
+        // Sqlite
+        "qwtel.sqlite-viewer"
 
       ],
       "settings": {
